@@ -31,7 +31,7 @@ export default function App() {
           <div className="logo-halo mb-10 flex h-44 w-44 items-center justify-center rounded-[42px] p-2 sm:mb-12 sm:h-52 sm:w-52">
             <div className="logo-frame flex h-full w-full items-center justify-center overflow-hidden rounded-[34px]">
               <img
-                src="/Gemini_Generated_Image_2869712bc10a05c3.jpeg"
+                src="/terzievlogo.jpeg"
                 alt="Terziev"
                 className="h-full w-full object-contain"
               />
