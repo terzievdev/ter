@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Loader2, X } from 'lucide-react';
 
 const YOUTUBE_EMBED =
-  'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+  'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1';
 
 export default function App() {
   const [videoOpen, setVideoOpen] = useState(false);
@@ -69,7 +69,7 @@ export default function App() {
                 src={YOUTUBE_EMBED}
                 title="Rick Astley - Never Gonna Give You Up"
                 className="absolute inset-0 h-full w-full"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
                 referrerPolicy="strict-origin-when-cross-origin"
                 onLoad={() => setVideoReady(true)}
                 allowFullScreen
